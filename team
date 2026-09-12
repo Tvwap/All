@@ -1,0 +1,102 @@
+{
+  "international": [
+    { "id": 1, "name": "India", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 2, "name": "Afghanistan", "logo": "https://flagcdn.com/w40/af.png" },
+    { "id": 3, "name": "Australia", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 4, "name": "England", "logo": "https://flagcdn.com/w40/gb-eng.png" },
+    { "id": 5, "name": "Pakistan", "logo": "https://flagcdn.com/w40/pk.png" },
+    { "id": 6, "name": "South Africa", "logo": "https://flagcdn.com/w40/za.png" },
+    { "id": 7, "name": "New Zealand", "logo": "https://flagcdn.com/w40/nz.png" },
+    { "id": 8, "name": "West Indies", "logo": "https://flagcdn.com/w40/jm.png" },
+    { "id": 9, "name": "Sri Lanka", "logo": "https://flagcdn.com/w40/lk.png" },
+    { "id": 10, "name": "Japan", "logo": "https://flagcdn.com/w40/jp.png" },
+    { "id": 11, "name": "Bangladesh", "logo": "https://flagcdn.com/w40/bd.png" },
+    { "id": 12, "name": "Zimbabwe", "logo": "https://flagcdn.com/w40/zw.png" },
+    { "id": 13, "name": "Ireland", "logo": "https://flagcdn.com/w40/ie.png" },
+    { "id": 14, "name": "Scotland", "logo": "https://flagcdn.com/w40/gb-sct.png" },
+    { "id": 15, "name": "Netherlands", "logo": "https://flagcdn.com/w40/nl.png" },
+    { "id": 16, "name": "Nepal", "logo": "https://flagcdn.com/w40/np.png" },
+    { "id": 17, "name": "USA", "logo": "https://flagcdn.com/w40/us.png" },
+    { "id": 18, "name": "UAE", "logo": "https://flagcdn.com/w40/ae.png" },
+    { "id": 19, "name": "Oman", "logo": "https://flagcdn.com/w40/om.png" },
+    { "id": 20, "name": "Namibia", "logo": "https://flagcdn.com/w40/na.png" },
+    { "id": 21, "name": "Canada", "logo": "https://flagcdn.com/w40/ca.png" },
+    { "id": 22, "name": "Uganda", "logo": "https://flagcdn.com/w40/ug.png" }
+  ],
+  "ipl": [
+    { "id": 101, "name": "Mumbai Indians", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 102, "name": "Chennai Super Kings", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 103, "name": "Royal Challengers Bengaluru", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 104, "name": "Kolkata Knight Riders", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 105, "name": "Delhi Capitals", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 106, "name": "Punjab Kings", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 107, "name": "Rajasthan Royals", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 108, "name": "Sunrisers Hyderabad", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 109, "name": "Gujarat Titans", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 110, "name": "Lucknow Super Giants", "logo": "https://flagcdn.com/w40/in.png" }
+  ],
+  "wpl": [
+    { "id": 120, "name": "Mumbai Indians Women", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 121, "name": "Royal Challengers Bengaluru Women", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 122, "name": "Delhi Capitals Women", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 123, "name": "UP Warriorz", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 124, "name": "Gujarat Giants Women", "logo": "https://flagcdn.com/w40/in.png" }
+  ],
+  "psl": [
+    { "id": 201, "name": "Lahore Qalandars", "logo": "https://flagcdn.com/w40/pk.png" },
+    { "id": 202, "name": "Karachi Kings", "logo": "https://flagcdn.com/w40/pk.png" },
+    { "id": 203, "name": "Islamabad United", "logo": "https://flagcdn.com/w40/pk.png" },
+    { "id": 204, "name": "Peshawar Zalmi", "logo": "https://flagcdn.com/w40/pk.png" },
+    { "id": 205, "name": "Multan Sultans", "logo": "https://flagcdn.com/w40/pk.png" },
+    { "id": 206, "name": "Quetta Gladiators", "logo": "https://flagcdn.com/w40/pk.png" }
+  ],
+  "bbl": [
+    { "id": 301, "name": "Melbourne Stars", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 302, "name": "Melbourne Renegades", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 303, "name": "Sydney Sixers", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 304, "name": "Sydney Thunder", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 305, "name": "Brisbane Heat", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 306, "name": "Perth Scorchers", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 307, "name": "Adelaide Strikers", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 308, "name": "Hobart Hurricanes", "logo": "https://flagcdn.com/w40/au.png" }
+  ],
+  "cpl": [
+    { "id": 401, "name": "Trinbago Knight Riders", "logo": "https://flagcdn.com/w40/tt.png" },
+    { "id": 402, "name": "Barbados Royals", "logo": "https://flagcdn.com/w40/bb.png" },
+    { "id": 403, "name": "Jamaica Tallawahs", "logo": "https://flagcdn.com/w40/jm.png" },
+    { "id": 404, "name": "St Kitts and Nevis Patriots", "logo": "https://flagcdn.com/w40/kn.png" },
+    { "id": 405, "name": "Saint Lucia Kings", "logo": "https://flagcdn.com/w40/lc.png" },
+    { "id": 406, "name": "Guyana Amazon Warriors", "logo": "https://flagcdn.com/w40/gy.png" }
+  ],
+  "bpl": [
+    { "id": 501, "name": "Comilla Victorians", "logo": "https://flagcdn.com/w40/bd.png" },
+    { "id": 502, "name": "Dhaka Capitals", "logo": "https://flagcdn.com/w40/bd.png" },
+    { "id": 503, "name": "Fortune Barishal", "logo": "https://flagcdn.com/w40/bd.png" },
+    { "id": 504, "name": "Rangpur Riders", "logo": "https://flagcdn.com/w40/bd.png" },
+    { "id": 505, "name": "Sylhet Strikers", "logo": "https://flagcdn.com/w40/bd.png" },
+    { "id": 506, "name": "Chattogram Challengers", "logo": "https://flagcdn.com/w40/bd.png" }
+  ],
+  "sa20": [
+    { "id": 601, "name": "MI Cape Town", "logo": "https://flagcdn.com/w40/za.png" },
+    { "id": 602, "name": "Durban's Super Giants", "logo": "https://flagcdn.com/w40/za.png" },
+    { "id": 603, "name": "Joburg Super Kings", "logo": "https://flagcdn.com/w40/za.png" },
+    { "id": 604, "name": "Paarl Royals", "logo": "https://flagcdn.com/w40/za.png" },
+    { "id": 605, "name": "Pretoria Capitals", "logo": "https://flagcdn.com/w40/za.png" },
+    { "id": 606, "name": "Sunrisers Eastern Cape", "logo": "https://flagcdn.com/w40/za.png" }
+  ],
+  "ilt20": [
+    { "id": 701, "name": "Abu Dhabi Knight Riders", "logo": "https://flagcdn.com/w40/ae.png" },
+    { "id": 702, "name": "Desert Vipers", "logo": "https://flagcdn.com/w40/ae.png" },
+    { "id": 703, "name": "Dubai Capitals", "logo": "https://flagcdn.com/w40/ae.png" },
+    { "id": 704, "name": "Gulf Giants", "logo": "https://flagcdn.com/w40/ae.png" },
+    { "id": 705, "name": "MI Emirates", "logo": "https://flagcdn.com/w40/ae.png" },
+    { "id": 706, "name": "Sharjah Warriors", "logo": "https://flagcdn.com/w40/ae.png" }
+  ],
+  "lpl": [
+    { "id": 801, "name": "Colombo Strikers", "logo": "https://flagcdn.com/w40/lk.png" },
+    { "id": 802, "name": "Dambulla Sixers", "logo": "https://flagcdn.com/w40/lk.png" },
+    { "id": 803, "name": "Galle Marvels", "logo": "https://flagcdn.com/w40/lk.png" },
+    { "id": 804, "name": "Kandy Falcons", "logo": "https://flagcdn.com/w40/lk.png" },
+    { "id": 805, "name": "Jaffna Kings", "logo": "https://flagcdn.com/w40/lk.png" }
+  ]
+}
