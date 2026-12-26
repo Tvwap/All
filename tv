@@ -1,13 +1,13 @@
 [
   {
-    "name": "Demo",
+    "name": "A SPORTS",
     "logo":"",
     "id": "220",
     "mpd": "https://url.com/index.mpdkeyIdkey",
     "mpd1": "https://url1.com/index.mpdkeyIdkey",
     "url": "url.com/index.m3u8",
     "url1": "url1.com/index.m3u8",
-    "embed": "url.com/index.html",
+    "embed": "https://tv4wav2.pages.dev?link=35",
     "http": "http://anyurl.com"
   },
   {
