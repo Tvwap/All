@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Demo",
+    "id": "220",
+    "mpd": "https://url.com/index.mpdkeyIdkey",
+    "mpd1": "https://url1.com/index.mpdkeyIdkey",
+    "url": "url.com/index.m3u8",
+    "url1": "url1.com/index.m3u8",
+    "embed": "url.com/index.html",
+    "http": "http://anyurl.com"
+  },
+  {
+    "name": "T-Sports",
+    "id": "221",
+    "mpd": "https://tsports.com/index.mpdkeyIdkey",
+    "mpd1": "",
+    "url": "tsports.com/index.m3u8",
+    "url1": "",
+    "embed": "tsports.com/index.html",
+    "http": ""
+  },
+  {
+    "name": "PTV Sports",
+    "id": "222",
+    "mpd": "https://ptv.com/index.mpdkeyIdkey",
+    "mpd1": "",
+    "url": "ptv.com/index.m3u8",
+    "url1": "",
+    "embed": "ptv.com/index.html",
+    "http": "http://ptvurl.com"
+  },
+  {
+    "name": "Star Sports 1",
+    "id": "223",
+    "mpd": "https://starsports.com/index.mpdkeyIdkey",
+    "mpd1": "",
+    "url": "starsports.com/index.m3u8",
+    "url1": "",
+    "embed": "starsports.com/index.html",
+    "http": ""
+  },
+  {
+    "name": "Sony Sports Ten 1",
+    "id": "224",
+    "mpd": "https://sonysports.com/index.mpdkeyIdkey",
+    "mpd1": "",
+    "url": "sonysports.com/index.m3u8",
+    "url1": "",
+    "embed": "",
+    "http": "http://sonyurl.com"
+  }
+]
