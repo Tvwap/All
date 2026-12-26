@@ -1,6 +1,7 @@
 [
   {
     "name": "Demo",
+    "logo":"",
     "id": "220",
     "mpd": "https://url.com/index.mpdkeyIdkey",
     "mpd1": "https://url1.com/index.mpdkeyIdkey",
@@ -11,6 +12,7 @@
   },
   {
     "name": "T-Sports",
+    "logo":"",
     "id": "221",
     "mpd": "https://tsports.com/index.mpdkeyIdkey",
     "mpd1": "",
@@ -21,6 +23,7 @@
   },
   {
     "name": "PTV Sports",
+    "logo":"",
     "id": "222",
     "mpd": "https://ptv.com/index.mpdkeyIdkey",
     "mpd1": "",
@@ -31,6 +34,7 @@
   },
   {
     "name": "Star Sports 1",
+    "logo":"",
     "id": "223",
     "mpd": "https://starsports.com/index.mpdkeyIdkey",
     "mpd1": "",
@@ -41,6 +45,7 @@
   },
   {
     "name": "Sony Sports Ten 1",
+    "logo":"",
     "id": "224",
     "mpd": "https://sonysports.com/index.mpdkeyIdkey",
     "mpd1": "",
