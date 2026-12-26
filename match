@@ -1,1 +1,35 @@
+[
+  {
+    "name": "IPL",
+    "match": "1vs2",
+    "type": "t20",
+    "channel_id": "223 224",
+    "date": "220127",
+    "indtime": "16"
+  },
+  {
+    "name": "IPL",
+    "match": "3vs7",
+    "type": "t20",
+    "channel_id": "223 224",
+    "date": "250127",
+    "indtime": "19"
+  },
+  {
+    "name": "IPL",
+    "match": "4vs5",
+    "type": "t20",
+    "channel_id": "221 222",
+    "date": "260127",
+    "indtime": "15"
+  },
+  {
+    "name": "IPL",
+    "match": "6vs8",
+    "type": "t20",
+    "channel_id": "223 224",
+    "date": "260127",
+    "indtime": "19"
+  }
+]
 
