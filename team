@@ -1,5 +1,5 @@
 {
-  "international": [
+    "international": [
     { "id": 0, "name": "TBC", "logo": "https://flagcdn.com/w40/in.png" },
     { "id": 1, "name": "India", "logo": "https://flagcdn.com/w40/in.png" },
     { "id": 2, "name": "Afghanistan", "logo": "https://flagcdn.com/w40/af.png" },
@@ -22,8 +22,31 @@
     { "id": 19, "name": "Oman", "logo": "https://flagcdn.com/w40/om.png" },
     { "id": 20, "name": "Namibia", "logo": "https://flagcdn.com/w40/na.png" },
     { "id": 21, "name": "Canada", "logo": "https://flagcdn.com/w40/ca.png" },
-    { "id": 22, "name": "Uganda", "logo": "https://flagcdn.com/w40/ug.png" }
+    { "id": 22, "name": "Uganda", "logo": "https://flagcdn.com/w40/ug.png" },
+    { "id": 23, "name": "India Women", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 24, "name": "Afghanistan Women", "logo": "https://flagcdn.com/w40/af.png" },
+    { "id": 25, "name": "Australia Women", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 26, "name": "England Women", "logo": "https://flagcdn.com/w40/gb-eng.png" },
+    { "id": 27, "name": "Pakistan Women", "logo": "https://flagcdn.com/w40/pk.png" },
+    { "id": 28, "name": "South Africa Women", "logo": "https://flagcdn.com/w40/za.png" },
+    { "id": 29, "name": "New Zealand Women", "logo": "https://flagcdn.com/w40/nz.png" },
+    { "id": 30, "name": "West Indies Women", "logo": "https://flagcdn.com/w40/jm.png" },
+    { "id": 31, "name": "Sri Lanka Women", "logo": "https://flagcdn.com/w40/lk.png" },
+    { "id": 32, "name": "Japan Women", "logo": "https://flagcdn.com/w40/jp.png" },
+    { "id": 33, "name": "Bangladesh Women", "logo": "https://flagcdn.com/w40/bd.png" },
+    { "id": 34, "name": "Zimbabwe Women", "logo": "https://flagcdn.com/w40/zw.png" },
+    { "id": 35, "name": "Ireland Women", "logo": "https://flagcdn.com/w40/ie.png" },
+    { "id": 36, "name": "Scotland Women", "logo": "https://flagcdn.com/w40/gb-sct.png" },
+    { "id": 37, "name": "Netherlands Women", "logo": "https://flagcdn.com/w40/nl.png" },
+    { "id": 38, "name": "Nepal Women", "logo": "https://flagcdn.com/w40/np.png" },
+    { "id": 39, "name": "USA Women", "logo": "https://flagcdn.com/w40/us.png" },
+    { "id": 40, "name": "UAE Women", "logo": "https://flagcdn.com/w40/ae.png" },
+    { "id": 41, "name": "Oman Women", "logo": "https://flagcdn.com/w40/om.png" },
+    { "id": 42, "name": "Namibia Women", "logo": "https://flagcdn.com/w40/na.png" },
+    { "id": 43, "name": "Canada Women", "logo": "https://flagcdn.com/w40/ca.png" },
+    { "id": 44, "name": "Uganda Women", "logo": "https://flagcdn.com/w40/ug.png" }
   ],
+
   "ipl": [
     { "id": 101, "name": "Mumbai Indians", "logo": "https://flagcdn.com/w40/in.png" },
     { "id": 102, "name": "Chennai Super Kings", "logo": "https://flagcdn.com/w40/in.png" },
