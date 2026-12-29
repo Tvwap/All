@@ -10,7 +10,7 @@
 
 {
     "name": "PTV Sports",
-    "logo":"",
+    "logo":"https://upload.wikimedia.org/wikipedia/en/e/e4/PTV_Sports.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
     "id": "102",
     
     "url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
@@ -20,7 +20,7 @@
 
 {
     "name": "Ten Sports",
-    "logo":"",
+    "logo":"https://upload.wikimedia.org/wikipedia/en/1/12/Ten_Sports_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
     "id": "103",
     
     "url": "https://live.msnetworks.net/ten-sports/master.m3u8"
@@ -42,7 +42,7 @@
   
   {
     "name": "Willowsports",
-    "logo":"",
+    "logo":"https://mms.businesswire.com/media/20241011098963/en/2269728/22/Willow_Sports_Stacked_Logo_-_White_%281%29.jpg",
     "id": "201",
     "mpd": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd290e09c837da78d5cd961978d390515cb748836c71e6a4ca68ef5b5652db6247",
     
