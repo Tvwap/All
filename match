@@ -204,6 +204,277 @@
       "indtime": "8"
     }
   ]
+},
+
+{
+  "name": "Big Bash League 2026-27",
+  "channel_id": "",
+  "matches": [
+    {
+      "match": "302vs306",
+      "type": "t20",
+      "date": "121226",
+      "indtime": "15"
+    },
+    {
+      "match": "303vs305",
+      "type": "t20",
+      "date": "151226",
+      "indtime": "13"
+    },
+    {
+      "match": "307vs304",
+      "type": "t20",
+      "date": "161226",
+      "indtime": "13"
+    },
+    {
+      "match": "308vs305",
+      "type": "t20",
+      "date": "171226",
+      "indtime": "13"
+    },
+    {
+      "match": "307vs301",
+      "type": "t20",
+      "date": "181226",
+      "indtime": "13"
+    },
+    {
+      "match": "304vs303",
+      "type": "t20",
+      "date": "191226",
+      "indtime": "13"
+    },
+    {
+      "match": "308vs306",
+      "type": "t20",
+      "date": "201226",
+      "indtime": "13"
+    },
+    {
+      "match": "301vs305",
+      "type": "t20",
+      "date": "211226",
+      "indtime": "13"
+    },
+    {
+      "match": "302vs303",
+      "type": "t20",
+      "date": "221226",
+      "indtime": "13"
+    },
+    {
+      "match": "304vs307",
+      "type": "t20",
+      "date": "231226",
+      "indtime": "13"
+    },
+    {
+      "match": "308vs302",
+      "type": "t20",
+      "date": "241226",
+      "indtime": "13"
+    },
+    {
+      "match": "303vs305",
+      "type": "t20",
+      "date": "261226",
+      "indtime": "12"
+    },
+    {
+      "match": "301vs306",
+      "type": "t20",
+      "date": "261226",
+      "indtime": "15"
+    },
+    {
+      "match": "304vs302",
+      "type": "t20",
+      "date": "271226",
+      "indtime": "13"
+    },
+    {
+      "match": "305vs307",
+      "type": "t20",
+      "date": "281226",
+      "indtime": "13"
+    },
+    {
+      "match": "301vs308",
+      "type": "t20",
+      "date": "291226",
+      "indtime": "13"
+    },
+    {
+      "match": "306vs304",
+      "type": "t20",
+      "date": "301226",
+      "indtime": "13"
+    },
+    {
+      "match": "307vs301",
+      "type": "t20",
+      "date": "311226",
+      "indtime": "13"
+    },
+    {
+      "match": "302vs303",
+      "type": "t20",
+      "date": "010127",
+      "indtime": "10"
+    },
+    {
+      "match": "305vs308",
+      "type": "t20",
+      "date": "010127",
+      "indtime": "13"
+    },
+    {
+      "match": "304vs306",
+      "type": "t20",
+      "date": "020127",
+      "indtime": "13"
+    },
+    {
+      "match": "303vs307",
+      "type": "t20",
+      "date": "030127",
+      "indtime": "13"
+    },
+    {
+      "match": "301vs302",
+      "type": "t20",
+      "date": "040127",
+      "indtime": "12"
+    },
+    {
+      "match": "306vs305",
+      "type": "t20",
+      "date": "040127",
+      "indtime": "15"
+    },
+    {
+      "match": "308vs304",
+      "type": "t20",
+      "date": "050127",
+      "indtime": "13"
+    },
+    {
+      "match": "307vs302",
+      "type": "t20",
+      "date": "060127",
+      "indtime": "13"
+    },
+    {
+      "match": "301vs303",
+      "type": "t20",
+      "date": "070127",
+      "indtime": "13"
+    },
+    {
+      "match": "305vs306",
+      "type": "t20",
+      "date": "080127",
+      "indtime": "13"
+    },
+    {
+      "match": "308vs307",
+      "type": "t20",
+      "date": "090127",
+      "indtime": "13"
+    },
+    {
+      "match": "303vs306",
+      "type": "t20",
+      "date": "100127",
+      "indtime": "8"
+    },
+    {
+      "match": "302vs305",
+      "type": "t20",
+      "date": "100127",
+      "indtime": "13"
+    },
+    {
+      "match": "304vs301",
+      "type": "t20",
+      "date": "110127",
+      "indtime": "13"
+    },
+    {
+      "match": "307vs308",
+      "type": "t20",
+      "date": "120127",
+      "indtime": "13"
+    },
+    {
+      "match": "306vs302",
+      "type": "t20",
+      "date": "130127",
+      "indtime": "13"
+    },
+    {
+      "match": "301vs308",
+      "type": "t20",
+      "date": "140127",
+      "indtime": "13"
+    },
+    {
+      "match": "303vs304",
+      "type": "t20",
+      "date": "150127",
+      "indtime": "13"
+    },
+    {
+      "match": "307vs306",
+      "type": "t20",
+      "date": "160127",
+      "indtime": "10"
+    },
+    {
+      "match": "302vs301",
+      "type": "t20",
+      "date": "160127",
+      "indtime": "13"
+    },
+    {
+      "match": "308vs303",
+      "type": "t20",
+      "date": "170127",
+      "indtime": "8"
+    },
+    {
+      "match": "305vs304",
+      "type": "t20",
+      "date": "170127",
+      "indtime": "14"
+    },
+    {
+      "match": "0vs0",
+      "type": "t20",
+      "date": "190127",
+      "indtime": "14"
+    },
+    {
+      "match": "0vs0",
+      "type": "t20",
+      "date": "200127",
+      "indtime": "14"
+    },
+    {
+      "match": "0vs0",
+      "type": "t20",
+      "date": "230127",
+      "indtime": "14"
+    },
+    {
+      "match": "0vs0",
+      "type": "t20",
+      "date": "260127",
+      "indtime": "14"
+    }
+  ]
 }
 
 
