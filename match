@@ -24,6 +24,56 @@
     }
   ]
 },
+{
+  "name": "India Women tour of South Africa, 2026",
+  "channel_id": "",
+  "matches": [
+    {
+      "match": "28vs23",
+      "type": "test",
+      "date": "091226",
+      "indtime": "13"
+    },
+    {
+      "match": "23vs28",
+      "type": "odi",
+      "date": "161226",
+      "indtime": "13"
+    },
+    {
+      "match": "23vs28",
+      "type": "odi",
+      "date": "191226",
+      "indtime": "17"
+    },
+    {
+      "match": "23vs28",
+      "type": "odi",
+      "date": "221226",
+      "indtime": "17"
+    },
+    {
+      "match": "28vs23",
+      "type": "t20",
+      "date": "261226",
+      "indtime": "21"
+    },
+    {
+      "match": "28vs23",
+      "type": "t20",
+      "date": "291226",
+      "indtime": "21"
+    },
+    {
+      "match": "28vs23",
+      "type": "t20",
+      "date": "301226",
+      "indtime": "21"
+    }
+  ]
+},
+
+
 
 {
   "name": "Super Smash 2026-27",
