@@ -208,7 +208,7 @@
 
 {
   "name": "Big Bash League 2026-27",
-  "channel_id": "",
+  "channel_id": "101,102,103",
   "matches": [
     {
       "match": "302vs306",
