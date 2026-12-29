@@ -134,10 +134,7 @@
   ],
   "super_smash": [
     {
-      "id": 900,
-      "name": "Canterbury",
-      "logo": ""
-    },
+      "id": 900, "name": "Canterbury", "logo": ""},
     {
       "id": 901,
       "name": "Auckland",
