@@ -14,44 +14,44 @@
     "name": "T-Sports",
     "logo":"",
     "id": "221",
-    "mpd": "https://tsports.com/index.mpdkeyIdkey",
+    "mpd": "",
     "mpd1": "",
-    "url": "tsports.com/index.m3u8",
+    "url": "",
     "url1": "",
-    "embed": "tsports.com/index.html",
+    "embed": "",
     "http": ""
   },
   {
     "name": "PTV Sports",
     "logo":"",
     "id": "222",
-    "mpd": "https://ptv.com/index.mpdkeyIdkey",
+    "mpd": "",
     "mpd1": "",
-    "url": "ptv.com/index.m3u8",
+    "url": "",
     "url1": "",
-    "embed": "ptv.com/index.html",
-    "http": "http://ptvurl.com"
+    "embed": "",
+    "http": ""
   },
   {
     "name": "Star Sports 1",
     "logo":"",
     "id": "223",
-    "mpd": "https://starsports.com/index.mpdkeyIdkey",
+    "mpd": "",
     "mpd1": "",
-    "url": "starsports.com/index.m3u8",
+    "url": "",
     "url1": "",
-    "embed": "starsports.com/index.html",
+    "embed": "",
     "http": ""
   },
   {
     "name": "Sony Sports Ten 1",
     "logo":"",
     "id": "224",
-    "mpd": "https://sonysports.com/index.mpdkeyIdkey",
+    "mpd": "",
     "mpd1": "",
-    "url": "sonysports.com/index.m3u8",
+    "url": "",
     "url1": "",
     "embed": "",
-    "http": "http://sonyurl.com"
+    "http": ""
   }
 ]
