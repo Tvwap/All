@@ -98,5 +98,40 @@
     { "id": 803, "name": "Galle Marvels", "logo": "https://flagcdn.com/w40/lk.png" },
     { "id": 804, "name": "Kandy Falcons", "logo": "https://flagcdn.com/w40/lk.png" },
     { "id": 805, "name": "Jaffna Kings", "logo": "https://flagcdn.com/w40/lk.png" }
+  ],
+  "super_smash": [
+    {
+      "id": 900,
+      "name": "Canterbury",
+      "logo": ""
+    },
+    {
+      "id": 901,
+      "name": "Auckland",
+      "logo": ""
+    },
+    {
+      "id": 902,
+      "name": "Otago",
+      "logo": ""
+    },
+    {
+      "id": 903,
+      "name": "Wellington",
+      "logo": ""
+    },
+    {
+      "id": 904,
+      "name": "Northern Districts",
+      "logo": ""
+    },
+    {
+      "id": 905,
+      "name": "Central Stags",
+      "logo": ""
+    }
+    
   ]
+
+  
 }
