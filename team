@@ -52,46 +52,14 @@
     { "id": 206, "name": "Quetta Gladiators", "logo": "https://flagcdn.com/w40/pk.png" }
   ],
     "bbl": [
-    {
-      "id": 301,
-      "name": "Melbourne Stars",
-      "logo": "https://flagcdn.com/w40/au.png"
-    },
-    {
-      "id": 302,
-      "name": "Melbourne Renegades",
-      "logo": "https://flagcdn.com/w40/au.png"
-    },
-    {
-      "id": 303,
-      "name": "Sydney Sixers",
-      "logo": "https://flagcdn.com/w40/au.png"
-    },
-    {
-      "id": 304,
-      "name": "Sydney Thunder",
-      "logo": "https://flagcdn.com/w40/au.png"
-    },
-    {
-      "id": 305,
-      "name": "Brisbane Heat",
-      "logo": "https://flagcdn.com/w40/au.png"
-    },
-    {
-      "id": 306,
-      "name": "Perth Scorchers",
-      "logo": "https://flagcdn.com/w40/au.png"
-    },
-    {
-      "id": 307,
-      "name": "Adelaide Strikers",
-      "logo": "https://flagcdn.com/w40/au.png"
-    },
-    {
-      "id": 308,
-      "name": "Hobart Hurricanes",
-      "logo": "https://flagcdn.com/w40/au.png"
-    }
+    { "id": 301, "name": "Melbourne Stars","logo":"https://flagcdn.com/w40/au.png"},
+    { "id": 302,"name": "Melbourne Renegades","logo":"https://flagcdn.com/w40/au.png" },
+    { "id": 303,  "name": "Sydney Sixers","logo":"https://flagcdn.com/w40/au.png" },
+    { "id": 304, "name": "Sydney Thunder","logo":"https://flagcdn.com/w40/au.png"},
+    { "id": 305, "name": "Brisbane Heat","logo":"https://flagcdn.com/w40/au.png"  },
+    {  "id": 306, "name": "Perth Scorchers","logo":"https://flagcdn.com/w40/au.png" },
+    {  "id": 307, "name": "Adelaide Strikers","logo":"https://flagcdn.com/w40/au.png"  },
+    {  "id": 308,  "name": "Hobart Hurricanes","logo":"https://flagcdn.com/w40/au.png" }
   ],
   "cpl": [
     { "id": 401, "name": "Trinbago Knight Riders", "logo": "https://flagcdn.com/w40/tt.png" },
@@ -133,33 +101,12 @@
     { "id": 805, "name": "Jaffna Kings", "logo": "https://flagcdn.com/w40/lk.png" }
   ],
   "super_smash": [
-    {
-      "id": 900, "name": "Canterbury", "logo": ""},
-    {
-      "id": 901,
-      "name": "Auckland",
-      "logo": ""
-    },
-    {
-      "id": 902,
-      "name": "Otago",
-      "logo": ""
-    },
-    {
-      "id": 903,
-      "name": "Wellington",
-      "logo": ""
-    },
-    {
-      "id": 904,
-      "name": "Northern Districts",
-      "logo": ""
-    },
-    {
-      "id": 905,
-      "name": "Central Stags",
-      "logo": ""
-    }
+    { "id": 900, "name": "Canterbury", "logo": ""},
+    { "id": 901, "name": "Auckland", "logo": ""  },
+    {"id": 902, "name": "Otago", "logo": ""},
+    { "id": 903, "name": "Wellington", "logo": "" },
+    { "id": 904, "name": "Northern Districts", "logo": ""  },
+    { "id": 905, "name": "Central Stags",  "logo": ""  }
     
   ]
 
