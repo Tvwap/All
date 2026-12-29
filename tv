@@ -28,9 +28,9 @@
   },
   
   {
-    "name": "T-Sports",
+    "name": "T Sports",
     "logo":"",
-    "id": "200",
+    "id": "104",
     "mpd": "",
     "mpd1": "",
     "url": "",
@@ -38,6 +38,18 @@
     "embed": "",
     "http": ""
   },
+
+  
+  {
+    "name": "Willowsports",
+    "logo":"",
+    "id": "201",
+    "mpd": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd290e09c837da78d5cd961978d390515cb748836c71e6a4ca68ef5b5652db6247",
+    
+    "url": "https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8"
+    
+  },
+  
   
   {
     "name": "Star Sports 1",
