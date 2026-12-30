@@ -81,6 +81,31 @@
     "mpd": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd12ed56d780abcfebcd23aa27e4ac50156784567890abcfebcd23aa27e4ac2814",
     "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
     
+  },
+
+  {
+    "name": "TNT SPORTS 1",
+    "logo":"https://yt3.googleusercontent.com/LsMejcvY6MC4kH5HASIlE5UEEmdszstpFHV8-8x9Hv1dzypYD2gvYKnyDxvUSA5xRnHwGtMRwg=s900-c-k-c0x00ffffff-no-rj",
+    "id": "502",
+    "mpd": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd69a5aa835a061ce64a630d1046727e40d02feac8a999bd06bf4059bf33411749"
+  },
+  {
+    "name": "TNT SPORTS 2",
+    "logo":"https://yt3.googleusercontent.com/LsMejcvY6MC4kH5HASIlE5UEEmdszstpFHV8-8x9Hv1dzypYD2gvYKnyDxvUSA5xRnHwGtMRwg=s900-c-k-c0x00ffffff-no-rj",
+    "id": "503",
+    "mpd": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpdf3df7843080ae743bf865dc5fdf64c68567c863bc12eb74788ea74888c042e1b"
+  },
+  {
+    "name": "TNT SPORTS 3",
+    "logo":"https://yt3.googleusercontent.com/LsMejcvY6MC4kH5HASIlE5UEEmdszstpFHV8-8x9Hv1dzypYD2gvYKnyDxvUSA5xRnHwGtMRwg=s900-c-k-c0x00ffffff-no-rj",
+    "id": "504",
+    "mpd": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpdcc91508324ce9dcaf425a43d58f1d9d4643e5474d9edd87c7d9091c8c97994ca"
+  },
+  {
+    "name": "TNT SPORTS 4",
+    "logo":"https://yt3.googleusercontent.com/LsMejcvY6MC4kH5HASIlE5UEEmdszstpFHV8-8x9Hv1dzypYD2gvYKnyDxvUSA5xRnHwGtMRwg=s900-c-k-c0x00ffffff-no-rj",
+    "id": "505",
+    "mpd": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpdfa34fa8c90336dd528c7a23871cad1fe552a78d1aeb74f1650d68255c5749408"
   }
 
 
