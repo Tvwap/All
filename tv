@@ -41,12 +41,9 @@
   
   {
     "name": "T Sports",
-    "logo":"",
+    "logo":"https://media.licdn.com/dms/image/v2/C560BAQEkzy6nAcsyag/company-logo_200_200/company-logo_200_200/0/1630662269264?e=2147483647&v=beta&t=Xyxc5WJFZRKGMmHUyjXuUmOmYGO9bgGLbkwV9uyduxo",
     "id": "104",
-    "mpd": "",
-    "mpd1": "",
-    "url": "",
-    "url1": "",
+    "url": "https://s5.sm-monirul.top/@sm_iptv_bd/jadoo/live.php/tspors/tracks-v1a1/mono.m3u8",
     "embed": "",
     "http": ""
   },
