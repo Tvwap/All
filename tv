@@ -81,15 +81,13 @@
   
   {
     "name": "Star Sports 1",
-    "logo":"",
-    "id": "300",
-    "mpd": "",
-    "mpd1": "",
-    "url": "",
-    "url1": "",
-    "embed": "",
-    "http": ""
+    "logo":"https://banner2.cleanpng.com/20180517/vte/avczx27bw.webp",
+    "id": "301",
+    "url": "https://media.amarnet.net/Star_Sports_1/tracks-v1a1/mono.m3u8"
   },
+
+
+  
   {
     "name": "Sony Sports Ten 1",
     "logo":"",
