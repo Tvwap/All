@@ -525,6 +525,84 @@
       "indtime": "14"
     }
   ]
+},
+
+{
+  "name": "England tour of South Africa, 2026-27",
+  "channel_id": "",
+  "matches": [
+    {
+      "match": "4vs6",
+      "type": "test",
+      "date": "171226",
+      "indtime": "13"
+    },
+    {
+      "match": "6vs4",
+      "type": "test",
+      "date": "261226",
+      "indtime": "13"
+    },
+    {
+      "match": "6vs4",
+      "type": "test",
+      "date": "030127",
+      "indtime": "14"
+    },
+    {
+      "match": "6vs4",
+      "type": "odi",
+      "date": "100127",
+      "indtime": "13"
+    },
+    {
+      "match": "6vs4",
+      "type": "odi",
+      "date": "130127",
+      "indtime": "17"
+    },
+    {
+      "match": "6vs4",
+      "type": "odi",
+      "date": "150127",
+      "indtime": "13"
+    }
+  ]
+},
+
+
+
+
+
+{
+  "name": "New Zealand tour of Australia, 2026-27",
+  "channel_id": "",
+  "matches": [
+    {
+      "match": "3vs7",
+      "type": "test",
+      "date": "091226",
+      "indtime": "7"
+    },
+    {
+      "match": "7vs3",
+      "type": "test",
+      "date": "171226",
+      "indtime": "6"
+    },
+    {
+      "match": "3vs7",
+      "type": "test",
+      "date": "261226",
+      "indtime": "5"
+    },
+    {
+      "match": "3vs7",
+      "type": "test",
+      "date": "040127",
+      "indtime": "5"
+    }
+  ]
 }
 
 
