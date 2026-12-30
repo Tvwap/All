@@ -226,188 +226,209 @@
 
 
 
+{
+  "name": "Women's Super Smash, 32 match 27Dec-30Jan",
+  "channel_id": "",
+  "matches": [
+    {
+      "match": "910vs911",
+      "type": "t20",
+      "date": "271226",
+      "indtime": "5"
+    },
+    {
+      "match": "912vs913",
+      "type": "t20",
+      "date": "271226",
+      "indtime": "5"
+    },
+    {
+      "match": "914vs915",
+      "type": "t20",
+      "date": "271226",
+      "indtime": "5"
+    },
+    {
+      "match": "912vs914",
+      "type": "t20",
+      "date": "301226",
+      "indtime": "5"
+    },
+    {
+      "match": "915vs910",
+      "type": "t20",
+      "date": "301226",
+      "indtime": "5"
+    },
+    {
+      "match": "913vs911",
+      "type": "t20",
+      "date": "301226",
+      "indtime": "5"
+    },
+    {
+      "match": "913vs912",
+      "type": "t20",
+      "date": "020127",
+      "indtime": "4"
+    },
+    {
+      "match": "911vs914",
+      "type": "t20",
+      "date": "020127",
+      "indtime": "4"
+    },
+    {
+      "match": "910vs915",
+      "type": "t20",
+      "date": "020127",
+      "indtime": "5"
+    },
+    {
+      "match": "910vs913",
+      "type": "t20",
+      "date": "040127",
+      "indtime": "3"
+    },
+    {
+      "match": "912vs911",
+      "type": "t20",
+      "date": "040127",
+      "indtime": "5"
+    },
+    {
+      "match": "914vs915",
+      "type": "t20",
+      "date": "040127",
+      "indtime": "6"
+    },
+    {
+      "match": "914vs913",
+      "type": "t20",
+      "date": "070127",
+      "indtime": "4"
+    },
+    {
+      "match": "910vs911",
+      "type": "t20",
+      "date": "070127",
+      "indtime": "5"
+    },
+    {
+      "match": "915vs912",
+      "type": "t20",
+      "date": "070127",
+      "indtime": "5"
+    },
+    {
+      "match": "911vs912",
+      "type": "t20",
+      "date": "100127",
+      "indtime": "4"
+    },
+    {
+      "match": "915vs913",
+      "type": "t20",
+      "date": "100127",
+      "indtime": "5"
+    },
+    {
+      "match": "914vs910",
+      "type": "t20",
+      "date": "100127",
+      "indtime": "6"
+    },
+    {
+      "match": "913vs915",
+      "type": "t20",
+      "date": "140127",
+      "indtime": "4"
+    },
+    {
+      "match": "912vs910",
+      "type": "t20",
+      "date": "140127",
+      "indtime": "5"
+    },
+    {
+      "match": "914vs911",
+      "type": "t20",
+      "date": "140127",
+      "indtime": "6"
+    },
+    {
+      "match": "911vs915",
+      "type": "t20",
+      "date": "170127",
+      "indtime": "4"
+    },
+    {
+      "match": "912vs914",
+      "type": "t20",
+      "date": "170127",
+      "indtime": "5"
+    },
+    {
+      "match": "913vs910",
+      "type": "t20",
+      "date": "170127",
+      "indtime": "6"
+    },
+    {
+      "match": "910vs914",
+      "type": "t20",
+      "date": "210127",
+      "indtime": "3"
+    },
+    {
+      "match": "912vs915",
+      "type": "t20",
+      "date": "210127",
+      "indtime": "5"
+    },
+    {
+      "match": "911vs913",
+      "type": "t20",
+      "date": "210127",
+      "indtime": "5"
+    },
+    {
+      "match": "910vs912",
+      "type": "t20",
+      "date": "240127",
+      "indtime": "3"
+    },
+    {
+      "match": "915vs911",
+      "type": "t20",
+      "date": "240127",
+      "indtime": "4"
+    },
+    {
+      "match": "913vs914",
+      "type": "t20",
+      "date": "240127",
+      "indtime": "6"
+    },
+    {
+      "match": "0vs0",
+      "type": "t20",
+      "date": "280127",
+      "indtime": "5"
+    },
+    {
+      "match": "0vs0",
+      "type": "t20",
+      "date": "300127",
+      "indtime": "5"
+    }
+  ]
+},
 
   
-  {
-    "name": "Super Smash, 29 match 30Dec-30Jan",
-    "channel_id": "",
-    "matches": [
-      {
-        "match": "900vs901",
-        "type": "t20",
-        "date": "301226",
-        "indtime": "8"
-      },
-      {
-        "match": "902vs903",
-        "type": "t20",
-        "date": "301226",
-        "indtime": "8"
-      },
-      {
-        "match": "904vs905",
-        "type": "t20",
-        "date": "301226",
-        "indtime": "10"
-      },
-      {
-        "match": "905vs900",
-        "type": "t20",
-        "date": "020127",
-        "indtime": "8"
-      },
-      {
-        "match": "904vs901",
-        "type": "t20",
-        "date": "020127",
-        "indtime": "8"
-      },
-      {
-        "match": "903vs902",
-        "type": "t20",
-        "date": "020127",
-        "indtime": "8"
-      },
-      {
-        "match": "903vs904",
-        "type": "t20",
-        "date": "040127",
-        "indtime": "7"
-      },
-      {
-        "match": "901vs905",
-        "type": "t20",
-        "date": "040127",
-        "indtime": "8"
-      },
-      {
-        "match": "900vs902",
-        "type": "t20",
-        "date": "040127",
-        "indtime": "10"
-      },
-      {
-        "match": "900vs904",
-        "type": "t20",
-        "date": "070127",
-        "indtime": "8"
-      },
-      {
-        "match": "903vs905",
-        "type": "t20",
-        "date": "070127",
-        "indtime": "8"
-      },
-      {
-        "match": "902vs901",
-        "type": "t20",
-        "date": "070127",
-        "indtime": "8"
-      },
-      {
-        "match": "905vs901",
-        "type": "t20",
-        "date": "100127",
-        "indtime": "8"
-      },
-      {
-        "match": "902vs904",
-        "type": "t20",
-        "date": "100127",
-        "indtime": "8"
-      },
-      {
-        "match": "900vs903",
-        "type": "t20",
-        "date": "100127",
-        "indtime": "10"
-      },
-      {
-        "match": "904vs902",
-        "type": "t20",
-        "date": "140127",
-        "indtime": "8"
-      },
-      {
-        "match": "901vs903",
-        "type": "t20",
-        "date": "140127",
-        "indtime": "8"
-      },
-      {
-        "match": "900vs905",
-        "type": "t20",
-        "date": "140127",
-        "indtime": "10"
-      },
-      {
-        "match": "905vs902",
-        "type": "t20",
-        "date": "170127",
-        "indtime": "8"
-      },
-      {
-        "match": "901vs900",
-        "type": "t20",
-        "date": "170127",
-        "indtime": "8"
-      },
-      {
-        "match": "904vs903",
-        "type": "t20",
-        "date": "170127",
-        "indtime": "10"
-      },
-      {
-        "match": "903vs900",
-        "type": "t20",
-        "date": "210127",
-        "indtime": "7"
-      },
-      {
-        "match": "901vs902",
-        "type": "t20",
-        "date": "210127",
-        "indtime": "8"
-      },
-      {
-        "match": "905vs904",
-        "type": "t20",
-        "date": "210127",
-        "indtime": "9"
-      },
-      {
-        "match": "903vs901",
-        "type": "t20",
-        "date": "240127",
-        "indtime": "7"
-      },
-      {
-        "match": "902vs905",
-        "type": "t20",
-        "date": "240127",
-        "indtime": "8"
-      },
-      {
-        "match": "904vs900",
-        "type": "t20",
-        "date": "240127",
-        "indtime": "10"
-      },
-      {
-        "match": "0vs0",
-        "type": "t20",
-        "date": "280127",
-        "indtime": "8"
-      },
-      {
-        "match": "0vs0",
-        "type": "t20",
-        "date": "300127",
-        "indtime": "8"
-      }
-    ]
-  },
+  
+      
+      
 
 
 
