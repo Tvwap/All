@@ -44,7 +44,16 @@
     { "id": 41, "name": "Oman Women", "logo": "https://flagcdn.com/w40/om.png" },
     { "id": 42, "name": "Namibia Women", "logo": "https://flagcdn.com/w40/na.png" },
     { "id": 43, "name": "Canada Women", "logo": "https://flagcdn.com/w40/ca.png" },
-    { "id": 44, "name": "Uganda Women", "logo": "https://flagcdn.com/w40/ug.png" }
+    { "id": 44, "name": "Uganda Women", "logo": "https://flagcdn.com/w40/ug.png" },
+       { "id": 45, "name": "India A", "logo": "https://flagcdn.com/w40/in.png" },
+    { "id": 46, "name": "Afghanistan A", "logo": "https://flagcdn.com/w40/af.png" },
+    { "id": 47, "name": "Australia A", "logo": "https://flagcdn.com/w40/au.png" },
+    { "id": 48, "name": "England A", "logo": "https://flagcdn.com/w40/gb-eng.png" },
+    { "id": 49, "name": "Pakistan A", "logo": "https://flagcdn.com/w40/pk.png" },
+    { "id": 50, "name": "South Africa A", "logo": "https://flagcdn.com/w40/za.png" },
+    { "id": 51, "name": "New Zealand A", "logo": "https://flagcdn.com/w40/nz.png" },
+    { "id": 52, "name": "West Indies A", "logo": "https://flagcdn.com/w40/jm.png" },
+    { "id": 53, "name": "Sri Lanka A", "logo": "https://flagcdn.com/w40/lk.png" }
   ],
 
 
