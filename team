@@ -168,7 +168,17 @@
     { "id": 904, "name": "Northern Districts", "logo": ""  },
     { "id": 905, "name": "Central Stags",  "logo": ""  }
     
+  ],
+
+    "womens_super_smash": [
+    { "id": 910, "name": "Wellington Blaze", "logo": "" },
+    { "id": 911, "name": "Central Hinds", "logo": "" },
+    { "id": 912, "name": "Auckland Hearts", "logo": "" },
+    { "id": 913, "name": "Northern Brave Women", "logo": "" },
+    { "id": 914, "name": "Canterbury Magicians", "logo": "" },
+    { "id": 915, "name": "Otago Sparks", "logo": "" }
   ]
+
 
   
 }
