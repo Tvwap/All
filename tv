@@ -72,5 +72,17 @@
     "url1": "",
     "embed": "",
     "http": ""
+  },
+
+  {
+    "name": "Euro Sports",
+    "logo":"https://logowik.com/content/uploads/images/474_eurosport.jpg",
+    "id": "501",
+    "mpd": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd12ed56d780abcfebcd23aa27e4ac50156784567890abcfebcd23aa27e4ac2814",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+    
   }
+
+
+  
 ]
