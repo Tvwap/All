@@ -116,13 +116,9 @@
     { "id": 705, "name": "MI Emirates", "logo": "https://flagcdn.com/w40/ae.png" },
     { "id": 706, "name": "Sharjah Warriors", "logo": "https://flagcdn.com/w40/ae.png" }
   ],
-  "lpl": [
-    { "id": 801, "name": "Colombo Strikers", "logo": "https://flagcdn.com/w40/lk.png" },
-    { "id": 802, "name": "Dambulla Sixers", "logo": "https://flagcdn.com/w40/lk.png" },
-    { "id": 803, "name": "Galle Marvels", "logo": "https://flagcdn.com/w40/lk.png" },
-    { "id": 804, "name": "Kandy Falcons", "logo": "https://flagcdn.com/w40/lk.png" },
-    { "id": 805, "name": "Jaffna Kings", "logo": "https://flagcdn.com/w40/lk.png" }
-  ],
+
+
+  
   "super_smash": [
     { "id": 900, "name": "Canterbury", "logo": ""},
     { "id": 901, "name": "Auckland", "logo": ""  },
