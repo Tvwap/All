@@ -35,6 +35,12 @@
 
 
 
+{ "name": "Ten Cricket",
+    "logo":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl3aN0ryLiLSNAhrnn3MnXSPTtEOKGRhKVRJdp_qligKbpjnkRXmTjD_M&s=10",
+    "id": "104",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8" },
+
+
 
 
      
@@ -42,7 +48,7 @@
   {
     "name": "T Sports",
     "logo":"https://media.licdn.com/dms/image/v2/C560BAQEkzy6nAcsyag/company-logo_200_200/company-logo_200_200/0/1630662269264?e=2147483647&v=beta&t=Xyxc5WJFZRKGMmHUyjXuUmOmYGO9bgGLbkwV9uyduxo",
-    "id": "104",
+    "id": "105",
     "url": "https://s5.sm-monirul.top/@sm_iptv_bd/jadoo/live.php/tspors/tracks-v1a1/mono.m3u8",
     "embed": "",
     "http": ""
