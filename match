@@ -697,7 +697,7 @@
   
   {
     "name": "England tour of South Africa, 6 match 17Dec-15Jan",
-    "channel_id": "",
+    "channel_id": "101,102,103,501",
     "matches": [
       {
         "match": "4vs6",
@@ -747,7 +747,7 @@
   
   {
     "name": "New Zealand tour of Australia, 4 match 09Dec-04Jan",
-    "channel_id": "",
+    "channel_id": "501,103",
     "matches": [
       {
         "match": "3vs7",
