@@ -47,6 +47,9 @@
     { "id": 44, "name": "Uganda Women", "logo": "https://flagcdn.com/w40/ug.png" }
   ],
 
+
+
+
   "ipl": [
     { "id": 101, "name": "Mumbai Indians", "logo": "https://flagcdn.com/w40/in.png" },
     { "id": 102, "name": "Chennai Super Kings", "logo": "https://flagcdn.com/w40/in.png" },
@@ -59,6 +62,9 @@
     { "id": 109, "name": "Gujarat Titans", "logo": "https://flagcdn.com/w40/in.png" },
     { "id": 110, "name": "Lucknow Super Giants", "logo": "https://flagcdn.com/w40/in.png" }
   ],
+
+
+  
   "wpl": [
     { "id": 120, "name": "Mumbai Indians Women", "logo": "https://flagcdn.com/w40/in.png" },
     { "id": 121, "name": "Royal Challengers Bengaluru Women", "logo": "https://flagcdn.com/w40/in.png" },
@@ -66,6 +72,10 @@
     { "id": 123, "name": "UP Warriorz", "logo": "https://flagcdn.com/w40/in.png" },
     { "id": 124, "name": "Gujarat Giants Women", "logo": "https://flagcdn.com/w40/in.png" }
   ],
+
+
+
+  
   "psl": [
     { "id": 201, "name": "Lahore Qalandars", "logo": "https://flagcdn.com/w40/pk.png" },
     { "id": 202, "name": "Karachi Kings", "logo": "https://flagcdn.com/w40/pk.png" },
@@ -74,6 +84,10 @@
     { "id": 205, "name": "Multan Sultans", "logo": "https://flagcdn.com/w40/pk.png" },
     { "id": 206, "name": "Quetta Gladiators", "logo": "https://flagcdn.com/w40/pk.png" }
   ],
+
+
+
+  
     "bbl": [
     { "id": 301, "name": "Melbourne Stars","logo":"https://flagcdn.com/w40/au.png"},
     { "id": 302,"name": "Melbourne Renegades","logo":"https://flagcdn.com/w40/au.png" },
@@ -84,6 +98,10 @@
     {  "id": 307, "name": "Adelaide Strikers","logo":"https://flagcdn.com/w40/au.png"  },
     {  "id": 308,  "name": "Hobart Hurricanes","logo":"https://flagcdn.com/w40/au.png" }
   ],
+
+
+
+  
   "cpl": [
     { "id": 401, "name": "Trinbago Knight Riders", "logo": "https://flagcdn.com/w40/tt.png" },
     { "id": 402, "name": "Barbados Royals", "logo": "https://flagcdn.com/w40/bb.png" },
@@ -92,6 +110,9 @@
     { "id": 405, "name": "Saint Lucia Kings", "logo": "https://flagcdn.com/w40/lc.png" },
     { "id": 406, "name": "Guyana Amazon Warriors", "logo": "https://flagcdn.com/w40/gy.png" }
   ],
+
+
+  
   "bpl": [
     { "id": 501, "name": "Comilla Victorians", "logo": "https://flagcdn.com/w40/bd.png" },
     { "id": 502, "name": "Dhaka Capitals", "logo": "https://flagcdn.com/w40/bd.png" },
@@ -100,6 +121,8 @@
     { "id": 505, "name": "Sylhet Strikers", "logo": "https://flagcdn.com/w40/bd.png" },
     { "id": 506, "name": "Chattogram Challengers", "logo": "https://flagcdn.com/w40/bd.png" }
   ],
+
+  .
   "sa20": [
     { "id": 601, "name": "MI Cape Town", "logo": "https://flagcdn.com/w40/za.png" },
     { "id": 602, "name": "Durban's Super Giants", "logo": "https://flagcdn.com/w40/za.png" },
@@ -108,6 +131,9 @@
     { "id": 605, "name": "Pretoria Capitals", "logo": "https://flagcdn.com/w40/za.png" },
     { "id": 606, "name": "Sunrisers Eastern Cape", "logo": "https://flagcdn.com/w40/za.png" }
   ],
+
+
+  
   "ilt20": [
     { "id": 701, "name": "Abu Dhabi Knight Riders", "logo": "https://flagcdn.com/w40/ae.png" },
     { "id": 702, "name": "Desert Vipers", "logo": "https://flagcdn.com/w40/ae.png" },
@@ -116,6 +142,21 @@
     { "id": 705, "name": "MI Emirates", "logo": "https://flagcdn.com/w40/ae.png" },
     { "id": 706, "name": "Sharjah Warriors", "logo": "https://flagcdn.com/w40/ae.png" }
   ],
+
+
+
+  
+
+  "apl": [
+    { "id": 800, "name": "Akcel United Kabul", "logo": "" },
+    { "id": 801, "name": "Kandahar Warriors", "logo": "" },
+    { "id": 802, "name": "Team Balkh", "logo": "" },
+    { "id": 803, "name": "Nangarhar Cosmic", "logo": "" },
+    { "id": 804, "name": "Team Paktia", "logo": "" }
+  ],
+
+
+  
 
 
   
