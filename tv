@@ -88,6 +88,12 @@
     "id": "301",
     "url": "https://media.amarnet.net/Star_Sports_1/tracks-v1a1/mono.m3u8"
   },
+  {
+    "name": "Star Sports 1 Hindi",
+    "logo":"https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7198/597198-h",
+    "id": "302",
+    "embed": "https://tv4wav2.pages.dev/?data7=16"
+  },
 
 
   
