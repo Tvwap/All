@@ -89,13 +89,11 @@
 
   
   {
-    "name": "Sony Sports Ten 1",
-    "logo":"",
-    "id": "400",
+    "name": "Sony Ten 1",
+    "logo":"https://jiotvimages.cdn.jio.com/dare_images/images/channel/d775ae813cdc8095ee6b82b227a986cd.png",
+    "id": "401",
     "mpd": "",
-    "mpd1": "",
-    "url": "",
-    "url1": "",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8",
     "embed": "",
     "http": ""
   },
