@@ -440,7 +440,7 @@
   
   {
     "name": "Big Bash League, 44 match 12Dec-26Jan",
-    "channel_id": "101,102,103",
+    "channel_id": "101,102,103,201,501",
     "matches": [
       {
         "match": "302vs306",
